@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aliyun Bill Parser"
+  short_description: "Parse Aliyun bill CSVs by model"
+  default_prompt: "Use $aliyun-bill-parser to parse this Aliyun billing CSV and summarize total and per-model cost."
